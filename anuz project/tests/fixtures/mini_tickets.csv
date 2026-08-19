@@ -1,0 +1,26 @@
+text,label
+"I was charged twice for my subscription",Billing
+"Please refund my last invoice",Billing
+"There is a duplicate charge on my card",Billing
+"The payment failed but you still billed me",Billing
+"Can I switch from annual to monthly billing?",Billing
+"My application keeps crashing when I upload a PDF",Technical
+"The API returns a 500 error",Technical
+"The app freezes after the latest update",Technical
+"File uploads fail with a network error",Technical
+"Search is extremely slow and never returns",Technical
+"I cannot reset my password",Account
+"I am locked out of my account",Account
+"Please change the email on my account",Account
+"The password reset link has expired",Account
+"How do I enable two-factor authentication?",Account
+"My package still has not arrived",Delivery
+"Tracking shows delivered but I received nothing",Delivery
+"The courier left the parcel at the wrong address",Delivery
+"I need overnight shipping for this order",Delivery
+"The box arrived damaged and items are missing",Delivery
+"What are your customer support hours?",General
+"Where can I find the user guide?",General
+"How do I get started with the product?",General
+"Do you have a student discount?",General
+"Where are your offices located?",General

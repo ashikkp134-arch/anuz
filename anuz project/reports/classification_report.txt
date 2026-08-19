@@ -1,0 +1,28 @@
+Customer Support Ticket Classifier — Evaluation
+Production model: Logistic Regression (TF-IDF unigram+bigram)
+
+5-fold stratified CV on all labeled data (more stable than one split)
+model                  acc mean±std f1 mean±std
+logistic_regression    0.760±0.058 0.759±0.061
+multinomial_nb         0.740±0.086 0.735±0.093
+linear_svc             0.780±0.068 0.775±0.072
+
+Bake-off (held-out test, stratified 80/20; n_test is small — treat as noisy)
+model                   accuracy  precision   recall       f1
+logistic_regression        0.650      0.740    0.650    0.638
+multinomial_nb             0.650      0.740    0.650    0.638
+linear_svc                 0.650      0.740    0.650    0.638
+
+Logistic Regression per-class (test)
+  Billing      P=0.600 R=0.750 F1=0.667 n=4
+  Technical    P=1.000 R=0.250 F1=0.400 n=4
+  Account      P=1.000 R=0.750 F1=0.857 n=4
+  Delivery     P=0.600 R=0.750 F1=0.667 n=4
+  General      P=0.500 R=0.750 F1=0.600 n=4
+
+Confusion matrix rows=true, cols=pred: ['Billing', 'Technical', 'Account', 'Delivery', 'General']
+  Billing      [3, 0, 0, 0, 1]
+  Technical    [0, 1, 0, 2, 1]
+  Account      [1, 0, 3, 0, 0]
+  Delivery     [0, 0, 0, 3, 1]
+  General      [1, 0, 0, 0, 3]

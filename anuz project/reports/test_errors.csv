@@ -1,0 +1,8 @@
+text,true,pred
+"Please stop the recurring charge, I no longer use the service",Billing,General
+We are seeing duplicate records created by the sync,Technical,Delivery
+"Thanks, my issue was already resolved",General,Billing
+Webhook deliveries are failing with SSL handshake errors,Technical,General
+Can you ship to a different address? I moved,Delivery,General
+The page throws a javascript exception in the console,Technical,Delivery
+Can I transfer ownership of this workspace to a colleague?,Account,Billing

@@ -1,0 +1,101 @@
+text,label
+"I was charged twice for my subscription",Billing
+"Please refund last month's invoice, I already cancelled",Billing
+"My credit card was declined but you still billed me",Billing
+"Why did my plan jump from $9 to $29 without notice?",Billing
+"I need a copy of my January invoice for accounting",Billing
+"The promo code SAVE20 did not apply at checkout",Billing
+"You charged me after I cancelled the trial",Billing
+"Can I switch from annual to monthly billing?",Billing
+"There is a duplicate charge of $49.99 on my statement",Billing
+"I was billed VAT twice on the same invoice",Billing
+"How do I update the card on file before the next renewal?",Billing
+"Please stop the recurring charge, I no longer use the service",Billing
+"The receipt has the wrong billing amount",Billing
+"Do you offer refunds within 14 days of purchase?",Billing
+"I was charged for a seat I already removed",Billing
+"The payment failed but you still charged my card",Billing
+"I want to contest a charge I do not recognize",Billing
+"The auto-renewal billed me after I downgraded",Billing
+"I was overcharged for add-on seats this billing cycle",Billing
+"My refund has not reached the original payment method",Billing
+"My application keeps crashing when I upload a PDF",Technical
+"The mobile app freezes on the settings screen",Technical
+"I cannot export reports to CSV, the button does nothing",Technical
+"Webhook deliveries are failing with SSL handshake errors",Technical
+"Search is extremely slow and sometimes never returns",Technical
+"File uploads over 10MB fail with a network error",Technical
+"The integration with Slack stopped posting messages",Technical
+"I get a blank white screen after the latest update",Technical
+"The chart widget fails to render for large datasets",Technical
+"Push notifications never arrive on Android",Technical
+"The SDK throws NullPointerException when parsing dates",Technical
+"CORS error when calling the API from our frontend",Technical
+"The background job queue is stuck and tasks never complete",Technical
+"We are seeing duplicate records created by the sync",Technical
+"The app crashes on launch after updating to version 3.2",Technical
+"The page throws a javascript exception in the console",Technical
+"Health check endpoint keeps returning 503",Technical
+"CSV import fails with a malformed file error",Technical
+"The websocket connection drops after a few minutes",Technical
+"Logs show a memory leak and the process restarts",Technical
+"I cannot reset my password",Account
+"I am locked out after too many login attempts",Account
+"Please change the email on my account",Account
+"How do I enable two-factor authentication?",Account
+"I want to delete my account and all personal data",Account
+"Someone else has access to my account, please secure it",Account
+"The password reset link says it has expired",Account
+"Can I transfer ownership of this workspace to a colleague?",Account
+"My username is taken but it used to be mine",Account
+"Please deactivate a former employee's login",Account
+"The magic link login does not work on my phone",Account
+"Please remove my phone number from the account",Account
+"I keep getting invalid credentials even with the right password",Account
+"How do I add a teammate with admin permissions?",Account
+"My account was suspended and I do not know why",Account
+"Please reset two-factor because I lost my authenticator",Account
+"I cannot sign in with single sign-on",Account
+"How do I recover a deactivated user login?",Account
+"Update my account recovery email address",Account
+"I need to change the owner of this organization account",Account
+"My package still has not arrived and it has been a week",Delivery
+"Tracking number shows delivered but I received nothing",Delivery
+"The courier left the parcel at the wrong address",Delivery
+"Can you ship to a different address? I moved",Delivery
+"The box arrived damaged and two items are missing",Delivery
+"Estimated delivery was Tuesday but it is now Friday",Delivery
+"I need overnight shipping for this package",Delivery
+"The tracking page has not updated in three days",Delivery
+"My shipment was marked shipped but no tracking is available",Delivery
+"Please hold my delivery, I will be away this week",Delivery
+"The driver says they attempted delivery but nobody came",Delivery
+"I received someone else's parcel in my package",Delivery
+"Can I pick up the package from a locker instead of home delivery?",Delivery
+"The shipping label has a typo in my street name",Delivery
+"Two of three items arrived, the third package is still pending",Delivery
+"Please resend the lost package under the original shipment",Delivery
+"The courier scanned the parcel as out for delivery all day",Delivery
+"My tracking number is invalid on the carrier site",Delivery
+"The warehouse shipped to my old address by mistake",Delivery
+"Where is my delayed package with tracking ID 1Z999",Delivery
+"What are your customer support hours?",General
+"Where can I find the user guide?",General
+"Are you hiring for support roles?",General
+"Can I book a product demo for my team?",General
+"What languages is the interface available in?",General
+"I love the new homepage design, thanks",General
+"Do you have an affiliate or referral program?",General
+"Where are your offices located?",General
+"Is there a community forum for users?",General
+"How do I contact a sales representative?",General
+"What is your data retention policy in general terms?",General
+"Are you closed on public holidays?",General
+"Can I use the product for a school project?",General
+"Where do I leave a review?",General
+"Thanks, my issue was already resolved",General
+"What time zone is your support team in?",General
+"Is there a newsletter I can subscribe to?",General
+"Can I visit your booth at the upcoming conference?",General
+"Do you publish a public status page?",General
+"Where can I read customer case studies?",General
